@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="TriggerEngage">
+  <defs>
+    <linearGradient id="emerald" x1="10" y1="7" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7af7ca"/>
+      <stop offset="0.52" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#18b981"/>
+    </linearGradient>
+    <radialGradient id="shine" cx="0" cy="0" r="1" gradientTransform="translate(17 12) rotate(49) scale(47)">
+      <stop stop-color="#fff" stop-opacity="0.32"/>
+      <stop offset="0.55" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="64" height="64" rx="15" fill="url(#emerald)"/>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="none" stroke="#d9fff1" stroke-opacity="0.34" stroke-width="2"/>
+  <rect width="64" height="64" rx="15" fill="url(#shine)"/>
+
+  <!-- The Boltplane: a send-dart whose fold-crease is a lightning bolt.
+       Pure paths (no masks) so it stays crisp in every favicon renderer. -->
+  <g fill="#061710" transform="translate(5.6 6.4) scale(0.8)">
+    <path d="M8 10 26.8 18.3 22.1 33.3 31 33.3 27.2 45.5 8 54 21.5 32Z"/>
+    <path d="M58 32 32.7 20.9 30.9 26.8 40 26.8 35.3 42Z"/>
+  </g>
+</svg>

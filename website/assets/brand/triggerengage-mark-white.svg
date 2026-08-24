@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="TriggerEngage mark">
+  <!-- Boltplane mark, white version — for dark backgrounds when a single light colour is needed. -->
+  <g fill="#ffffff">
+    <path d="M8 10 26.8 18.3 22.1 33.3 31 33.3 27.2 45.5 8 54 21.5 32Z"/>
+    <path d="M58 32 32.7 20.9 30.9 26.8 40 26.8 35.3 42Z"/>
+  </g>
+</svg>

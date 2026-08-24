@@ -8,6 +8,13 @@ semantic versioning once it reaches 1.0. Dates are ISO-8601.
 
 ### Added
 
+- **The Boltplane logo.** TriggerEngage has a real mark: a send-dart whose fold-crease is a
+  lightning bolt — an event fires, a message flies. It replaces the TE slab monogram across
+  the website (nav and footer lockups, comparison badges, favicon, app icons, and the social
+  og-image).
+- **Brand kit page.** `triggerengage.com/brand.html` documents the mark, tile, lockups,
+  colour palette, and typography, with downloadable SVG/PNG assets under
+  `website/assets/brand/`. Linked from the homepage footer.
 - **Expo push channel.** A second push driver alongside OneSignal, for teams shipping React
   Native apps with Expo. Connect it under **Channels → Push → Expo**; no project ID is
   required (the push token names the project), and an access token is only needed when the
