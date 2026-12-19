@@ -8,6 +8,12 @@ semantic versioning once it reaches 1.0. Dates are ISO-8601.
 
 ### Added
 
+- **A/B tests on broadcasts.** A draft broadcast can send 2–4 versions of its message (subject,
+  preheader, body), each to a weighted share of the segment. The split is exact and stored per
+  recipient, so retries keep each person's version. The delivery report shows sent, delivered,
+  opened and clicked per version and marks the leader by open or click rate. Needs
+  `php artisan migrate`. See [A/B testing](https://github.com/Trigger-engage/server/blob/main/docs/guides/ab-testing.md#broadcasts).
+
 - **The Boltplane logo.** TriggerEngage has a real mark: a send-dart whose fold-crease is a
   lightning bolt — an event fires, a message flies. It replaces the TE slab monogram across
   the website (nav and footer lockups, comparison badges, favicon, app icons, and the social
