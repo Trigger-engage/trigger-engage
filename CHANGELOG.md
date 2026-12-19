@@ -13,6 +13,13 @@ semantic versioning once it reaches 1.0. Dates are ISO-8601.
   recipient, so retries keep each person's version. The delivery report shows sent, delivered,
   opened and clicked per version and marks the leader by open or click rate. Needs
   `php artisan migrate`. See [A/B testing](https://github.com/Trigger-engage/server/blob/main/docs/guides/ab-testing.md#broadcasts).
+- **Broadcast goals and trustworthy results.** A broadcast can name an event that counts as
+  success within 1–30 days (e.g. `session_booked`), counted per A/B version or as one line on an
+  untested broadcast. A/B results now say whether the gap can be trusted (too early / not clear /
+  clear at 95% confidence), count unsubscribes per version, and link to each version's messages.
+  The composer estimates the smallest gap a test can detect, warns that Apple Mail inflates open
+  rates, sends a test of any version, and finally exposes the push notification title. The MCP
+  draft tools can set versions and goals. Needs `php artisan migrate`.
 
 - **The Boltplane logo.** TriggerEngage has a real mark: a send-dart whose fold-crease is a
   lightning bolt — an event fires, a message flies. It replaces the TE slab monogram across
