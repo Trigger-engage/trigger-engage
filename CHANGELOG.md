@@ -13,6 +13,11 @@ semantic versioning once it reaches 1.0. Dates are ISO-8601.
   recipient, so retries keep each person's version. The delivery report shows sent, delivered,
   opened and clicked per version and marks the leader by open or click rate. Needs
   `php artisan migrate`. See [A/B testing](https://github.com/Trigger-engage/server/blob/main/docs/guides/ab-testing.md#broadcasts).
+- **Test on part of the audience, then send the winner.** An A/B broadcast can go to a test group
+  first (1–99% of the audience) and hold everyone else back. Send the winning version to them from
+  the delivery report, or let it go automatically after a set number of hours (driven by
+  `engage:tick`; with no clear leader nothing is sent and a person picks). The MCP draft tools take
+  `ab_test`, and `send_broadcast_winner` sends the winner. Needs `php artisan migrate`.
 - **Broadcast goals and trustworthy results.** A broadcast can name an event that counts as
   success within 1–30 days (e.g. `session_booked`), counted per A/B version or as one line on an
   untested broadcast. A/B results now say whether the gap can be trusted (too early / not clear /
